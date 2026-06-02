@@ -1,0 +1,12 @@
+container {
+    background: gray;
+    font-family: 'Poppins', sans-serif;
+
+}
+#form{
+    width: 1000px;
+    padding: 20px;
+    background-color: antiquewhite;
+    margin: 5vh auto 0 auto;
+
+}
